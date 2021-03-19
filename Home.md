@@ -2,9 +2,10 @@
 
 ## ### Here is the structure of the project. 
 
+* Assignment3HandIn.html
 * Procfile
-*  ReadMe.md
-*  composer.json
+* ReadMe.md
+* composer.json
 * --idea
 * --codeStyles
 * --+codeStyleConfig.xml
